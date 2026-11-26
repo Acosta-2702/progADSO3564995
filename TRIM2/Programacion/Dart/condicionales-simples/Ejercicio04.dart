@@ -23,16 +23,16 @@ void main(List<String> args) {
   // 3. Proceso
   descuento = 0;
   if (clave == 1) {
-    descuento = precio * 0.10;
+    descuento = precio * 0.1;
   }
   if (clave == 2) {
-    descuento = precio * 0.20;
+    descuento = precio * 0.2;
   }
   precioFinal = precio - descuento;
 
   // 4. Salida
-  print("Artículo: $articulo");
-  print("Clave: $clave");
-  print("Precio original: ${precio.toInt()}");
-  print("Precio con descuento: ${precioFinal.toInt()}");
+  print("El Artículo es: $articulo");
+  print("La Clave es: $clave");
+  print("El Precio original es: ${precio.toInt()}");
+  print("El Precio con descuento es: ${precioFinal.toInt()}");
 }

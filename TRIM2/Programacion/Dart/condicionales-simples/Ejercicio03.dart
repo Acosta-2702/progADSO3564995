@@ -7,29 +7,29 @@ import 'dart:io';
 
 void main(List<String> args) {
   // 1. Definicion Vbles
-  String modelo, teclado;
-  double precioUnitario, total, descuento;
   int cantidad;
+  double precioUnitario, total, descuento;
+  String modelo, teclado;
 
   // 2. Entrada
-  print("Ingrese el modelo del traje:");
+  print("Ingrese el modelo del traje: ");
   modelo = stdin.readLineSync() ?? "";
-  print("Ingrese el precio unitario:");
+  print("Ingrese el precio unitario: ");
   teclado = stdin.readLineSync() ?? "";
   precioUnitario = double.parse(teclado);
-  print("Ingrese la cantidad de trajes:");
+  print("Ingrese la cantidad de trajes: ");
   teclado = stdin.readLineSync() ?? "";
   cantidad = int.parse(teclado);
 
   // 3. Proceso
-  total = precioUnitario * cantidad;
+  total = precioUnitario * cantidad; // Subtotal
   descuento = 0;
   if (cantidad >= 3) {
-    descuento = total * 0.17;
+    descuento = total * 0.17; // 17% del subtotal
   }
   total = total - descuento;
 
   // 4. Salida
-  print("Modelo: $modelo");
+  print("El Modelo del traje es: $modelo");
   print("El total a pagar es ${total.toInt()} con un descuento de ${descuento.toInt()}");
 }
