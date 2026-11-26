@@ -10,7 +10,7 @@ void main(List<String> args) {
   double precioLlanta, total;
 
   // 2. Entrada
-  print("Ingrese la cantidad de llantas:");
+  print("Ingrese la cantidad de llantas: ");
   teclado = stdin.readLineSync() ?? "";
   cantidad = int.parse(teclado);
 
@@ -22,6 +22,6 @@ void main(List<String> args) {
   total = precioLlanta * cantidad;
 
   // 4. Salida
-  print("El precio por llanta es ${precioLlanta.toInt()}");
-  print("El total a pagar es ${total.toInt()}");
+  print("El precio por llanta es: ${precioLlanta.toInt()}");
+  print("El total a pagar es: ${total.toInt()}");
 }
