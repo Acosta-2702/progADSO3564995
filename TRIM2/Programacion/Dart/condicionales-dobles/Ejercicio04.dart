@@ -5,7 +5,30 @@
 // La empresa quiere saber cuanto debe pagar un comprador por concepto de cuota inicial y cuanto por cada
 // pago mensual ingresando el valor de la casa.
 
+import 'dart:io';
+
 void main(List<String> args) {
   // 1. Definicion Vbles
-  
+  double valorCasa, ingresos, cuotaInicial, pagoMensual;
+  String teclado;
+
+  // 2. Entrada
+  print("Ingrese el valor de la casa: ");
+  teclado = stdin.readLineSync() ?? "";
+  valorCasa = double.parse(teclado);
+  print("Ingrese los ingresos del comprador: ");
+  teclado = stdin.readLineSync() ?? "";
+  ingresos = double.parse(teclado);
+
+  // 3. Proceso
+  if (ingresos >= 800000) {
+    cuotaInicial = valorCasa * 0.15;
+    pagoMensual = (valorCasa - cuotaInicial) / (10 * 12);
+  } else {
+    cuotaInicial = valorCasa * 0.30;
+    pagoMensual = (valorCasa - cuotaInicial) / (7 * 12);
+  }
+
+  // 4. Salida
+  print("La cuota inicial es: $cuotaInicial y el pago mensual es: $pagoMensual");
 }
